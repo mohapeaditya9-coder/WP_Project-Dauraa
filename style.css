@@ -1,0 +1,125 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFE08A;
+    margin: 0;
+    line-height: 1.6;
+}
+
+
+header,
+footer {
+    background-color: #d9a441;
+    text-align: center;
+    padding: 10px;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    background-color: #8a5a00;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px;
+}
+
+img {
+    width: 200px;
+    height: 180px;
+    border: 3px solid #8a5a00;
+    border-radius: 10px;
+}
+
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #8a5a00;
+    text-align: center;
+}
+
+/* City cards (Grid) */
+.cities {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.card ul {
+    text-align: left;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+th,
+td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #ffd35c;
+}
+
+
+dt {
+    font-weight: bold;
+}
+
+
+input,
+select {
+    padding: 6px;
+    margin: 4px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #8a5a00;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
