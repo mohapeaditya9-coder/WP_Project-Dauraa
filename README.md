@@ -107,4 +107,4 @@ The site is hosted directly from the `main` branch via GitHub Pages.
 ## Contributors
 
 - **Aditya Avinash Mohape** ([@mohapeaditya9-coder](https://github.com/mohapeaditya9-coder))
-- **prajwalmote49**
+- **Prajwal Mote** ([@prajwalmote49](https://github.com/prajwalmote49))
