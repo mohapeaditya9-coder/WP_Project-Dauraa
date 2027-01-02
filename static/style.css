@@ -42,8 +42,8 @@ nav a{
 #hero{
     display:flex;
     flex-direction: column;
-    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("..static/images/home/home_img.png");
     background-size: cover;
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("images/home/home.jpg");
     background-position: center;
     background-repeat: no-repeat;
     min-height: 455px;
