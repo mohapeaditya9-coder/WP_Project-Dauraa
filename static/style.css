@@ -320,14 +320,27 @@ table {
 
     margin-bottom: 0px;
 }
+#about h2,
+#emergency h2{
+    color: #0f4c5c;
+}
+
+#emergency .feature{
+    border-top: 4px solid #0f4c5c;
+    padding-top: 5px;
+}
+
+#emergency .feature h3{
+    border-top: none;
+}
 
 #about{
        padding: 0px max(clamp(20px, 5vw, 100px), calc((100% - 1200px) / 2)) 20px;
     margin-top: 0px;
 }
-#about h2, #emergency h2{
-    font-size:32px;
-    color:white;
+#about h2,
+#emergency h2{
+    color: #0f4c5c;
 }
 footer{
         padding: 15px max(clamp(20px, 5vw, 100px), calc((100% - 1200px) / 2)) 20px;
