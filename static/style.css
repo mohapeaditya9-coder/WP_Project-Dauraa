@@ -217,6 +217,7 @@ nav a{
 table {
     border-collapse: collapse;
     overflow-x: auto;
+    background-color: white;
     
 }
 .table-scroll th{
