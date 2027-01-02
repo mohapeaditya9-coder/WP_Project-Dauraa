@@ -5,12 +5,12 @@ body {
     font-family: 'Poppins', sans-serif;
     margin: 0;
     padding: 0;
-    background-color: white;
+    background-color: #fffdf8;
 }
 header{
     display:flex;
     font-family: 'Bricolage Grotesque', sans-serif;;
-    background-color: #1f2a5c;
+    background-color: #0f4c5c;
     justify-content: space-between;
     height: 82px;
     padding-inline: max(clamp(20px, 5vw, 100px), calc((100% - 1200px) / 2));
@@ -25,7 +25,7 @@ header{
    
 }
 header h1{
-    color:#f2a900;
+    color:#FFE08A;
    
 }
  nav {
@@ -42,7 +42,7 @@ nav a{
 #hero{
     display:flex;
     flex-direction: column;
-    background-color: #f2a900;
+    background-color: #FFE08A;
     min-height: 455px;
     align-items: center;
     justify-content: center;
@@ -50,7 +50,7 @@ nav a{
    
 }
 #hero h1{
-    color:#1f2a5c;
+    color:#0f4c5c;
     font-size: clamp(32px, 5vw, 72px);
     text-align: center;
     font-weight: 800;
@@ -73,7 +73,7 @@ nav a{
     width: 100%;
     max-width: 748px;
     height: 73px;
-    background-color: white;
+    background-color: #fffdf8;
     border-radius: 12px;
     overflow: hidden;
     padding: 8px;
@@ -94,7 +94,7 @@ nav a{
     height: 55px;
     width: 128px;
     border-radius: 8px;
-    background-color: #a3174f;
+    background-color: #0f4c5c;
     border:none;
     color: white;
     font-size: 16px;
@@ -109,7 +109,7 @@ nav a{
 
 }
 #places h2{
-    color:#1f2a5c;
+    color:#0f4c5c;
     font-size: 36px;
     margin-top: 20px;
     font-weight: 900;
@@ -137,26 +137,26 @@ nav a{
     }
 }
 .card h3{
-    color:#1f2a5c;
+    color:#0f4c5c;
     font-size: 28px;
     padding-top: 0%;
     font-weight: 800;
 }
 .card a{
     text-decoration: none;
-    color:#ad3c66;
+    color:#0f4c5c;
     margin-top: auto;
 }
 
 #why{
-    background-color:#f0f3fa ;
+    background-color:#fdf3e3 ;
     padding: 10px max(clamp(20px, 5vw, 100px), calc((100% - 1200px) / 2)) 20px;
     height: auto;
     box-sizing: border-box;
 }
 #why h2{
     font-size: 30px;
-    color: #1f2a5c;
+    color: #0f4c5c;
     padding-top: 50px;
     padding-bottom: 0;
     font-weight: 800;
@@ -185,15 +185,15 @@ nav a{
     }
 }
 .feature h3{
-    color: #1f2a5c;
+    color: #0f4c5c;
     font-size: 20px;
     font-weight: 800;
-    border-top: 4px solid #f2a900;
+    border-top: 4px solid #FFE08A;
     padding-top: 7px;
 
 }
 .feature p{
-    color: #333344;
+    color: #37474f;
     font-weight: 400;
     margin: 0;
     line-height: 1.6;
@@ -204,10 +204,10 @@ nav a{
 }
 #hotels h2{
     font-size: 32px;
-    color:#1f2a5c;
+    color:#0f4c5c;
 }
 #hotels p{
-    color:#333344;
+    color:#37474f;
     padding: 0px;  
 }
 table {
@@ -218,19 +218,19 @@ table {
 .table-scroll th{
     border:1px solid #cccccc4a;
     padding: 10px;
-    background-color: #1f2a5c;
+    background-color: #0f4c5c;
     color:white;
     font-weight: lighter;
 }
 .table-scroll  td {
     border: 1px solid #cccccc;
     padding: 12px;
-    background-color: white;
-    color: #333344;
+    background-color: #fffdf8;
+    color: #37474f;
 }
 #plan{
     display: grid;
-    background-color: #f0f3fa;
+    background-color: #fdf3e3;
     grid-template-columns: 1fr 1fr;    
         padding: 10px max(clamp(20px, 5vw, 100px), calc((100% - 1200px) / 2)) 20px;
 
@@ -241,12 +241,12 @@ table {
     }
 }
 #plan h2{
-    color:#1f2a5c;
+    color:#0f4c5c;
     font-size: 32px;
 
 }
 #plan li{
-   color:#333344;
+   color:#37474f;
    margin:5px 0px;
 }
 .trip form {
@@ -294,10 +294,10 @@ table {
     gap: 8px;
 }
 .trip button[type="submit"]{
-    background-color: #a2174e;
+    background-color: #0f4c5c;
 }
 .trip button[type="reset"]{
-    background-color: #1f2a5c;
+    background-color: #607d86;
 }
 
 #emergency{
@@ -312,14 +312,14 @@ table {
 }
 #about h2, #emergency h2{
     font-size:32px;
-    color:#1f2a5c;
+    color:#0f4c5c;
 }
 footer{
         padding: 15px max(clamp(20px, 5vw, 100px), calc((100% - 1200px) / 2)) 20px;
     display: flex;
     justify-content: center;
-    background-color: #1f2a5c;
-    color:#999;
+    background-color: #0f4c5c;
+    color:#e8f1f2;
     align-items: center;
 }
 footer p{
