@@ -316,7 +316,7 @@ table {
 }
 #about h2, #emergency h2{
     font-size:32px;
-    color:#0f4c5c;
+    color:white;
 }
 footer{
         padding: 15px max(clamp(20px, 5vw, 100px), calc((100% - 1200px) / 2)) 20px;
