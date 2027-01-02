@@ -303,6 +303,17 @@ table {
 .trip button[type="reset"]{
     background-color: #607d86;
 }
+.trip{
+    background-color: white;
+    border: 2px solid #0f4c5c;
+    border-radius: 20px;
+    padding: 25px 30px;
+    margin: 20px 0;
+}
+
+.trip h2{
+    margin-top: 0;
+}
 
 #emergency{
         padding: 10px max(clamp(20px, 5vw, 100px), calc((100% - 1200px) / 2)) 0px;
