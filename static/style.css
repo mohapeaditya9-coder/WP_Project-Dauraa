@@ -25,7 +25,7 @@ header{
    
 }
 header h1{
-    color:#FFA500;
+    color:#FFE08A;
    
 }
  nav {
@@ -42,7 +42,10 @@ nav a{
 #hero{
     display:flex;
     flex-direction: column;
-    background-color: #FFE08A;
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("/static/images/home/landing_img.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     min-height: 455px;
     align-items: center;
     justify-content: center;
@@ -50,7 +53,7 @@ nav a{
    
 }
 #hero h1{
-    color:#0f4c5c;
+    color:#FFE08A;
     font-size: clamp(32px, 5vw, 72px);
     text-align: center;
     font-weight: 800;
@@ -61,6 +64,7 @@ nav a{
     border-top: none;
     padding:15px;
     margin:0px;
+    color: white;
 }
 #search {
     width: 90%;
